@@ -169,9 +169,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "merge-machines"
-version = "0.5.0"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc1ecac41f302682d3b375544b1fb27e4c071dfe29c52b7fb031766857e72dd7"
+checksum = "cc893be54ce2409d9de3f527cf90506287c3fd881951128f95e192fd550a92bf"
 
 [[package]]
 name = "minimal-lexical"
