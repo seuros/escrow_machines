@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.3](https://github.com/seuros/escrow_machines/compare/escrow_machines/v0.7.2...escrow_machines/v0.7.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the merge-machines floor to 0.5.1 ([ff42dcd](https://github.com/seuros/escrow_machines/commit/ff42dcd4293b084288f71a9efa69364fcdbff526))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([4493459](https://github.com/seuros/escrow_machines/commit/44934594797eeb8af015f1a596a80c7b22982d0c))
+
 ## [0.7.2](https://github.com/seuros/escrow_machines/compare/escrow_machines/v0.7.1...escrow_machines/v0.7.2) (2026-11-16)
 
 

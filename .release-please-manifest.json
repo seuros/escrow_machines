@@ -1,5 +1,5 @@
 {
-  ".": "0.7.2",
-  "ext/escrow_machines_native/core": "0.6.1",
-  "ext/escrow_machines_native/ffi": "0.1.6"
+  ".": "0.7.3",
+  "ext/escrow_machines_native/core": "0.6.2",
+  "ext/escrow_machines_native/ffi": "0.1.7"
 }

@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/seuros/escrow_machines/compare/escrow-machines-v0.6.1...escrow-machines-v0.6.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([4493459](https://github.com/seuros/escrow_machines/commit/44934594797eeb8af015f1a596a80c7b22982d0c))
+
 ## [0.6.1](https://github.com/seuros/escrow_machines/compare/escrow-machines-v0.6.0...escrow-machines-v0.6.1) (2026-11-16)
 
 
